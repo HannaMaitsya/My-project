@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Restaurant</title>
+  <style>
+    /* ...existing code... */
+body {
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 22px; /* memperbesar font dasar */
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px; /* memperbesar jarak antar elemen */
+}
+
+.image img {
+  width: 320px; /* memperbesar gambar */
+}
+
+.content h1 {
+  font-size: 48px; /* memperbesar judul */
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.content p {
+  font-size: 22px; /* memperbesar paragraf */
+  color: #555;
+  margin-bottom: 32px;
+  max-width: 400px;
+}
+
+button {
+  padding: 18px 40px; /* memperbesar tombol */
+  border: 2px solid #b1b479;
+  border-radius: 28px;
+  background: none;
+  font-size: 22px; /* memperbesar font tombol */
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #faffb9;
+  color: #d6c632;
+}
+/* ...existing code... */
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="image">
+      <img src="img/wlcm.gif" alt="Admin Illustration">
+    </div>
+    <div class="content">
+      <h1>Selamat Datang Admin!</h1>
+      <p>Teruslah semangat mengelola restoran ini, pastikan pelanggan selalu puas dengan layanan terbaik!</p>
+      <button onclick="window.location.href='beranda.php'">Masuk</button>
+    </div>
+  </div>
+</body>
+</html>
